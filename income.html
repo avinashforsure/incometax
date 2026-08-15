@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income Tax Department - Demo</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f4f7;
+        }
+
+        .header {
+            background: #243b64;
+            color: white;
+            padding: 18px 50px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            width: 55px;
+            height: 55px;
+            border: 2px solid white;
+            border-radius: 50%;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .header p {
+            margin: 5px 0 0;
+            font-size: 13px;
+        }
+
+        .demo {
+            background: #ffe6e6;
+            color: #b00020;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            border-bottom: 1px solid #ffb3b3;
+        }
+
+        .container {
+            width: 80%;
+            margin: 35px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+        }
+
+        .title {
+            color: #243b64;
+            border-bottom: 2px solid #243b64;
+            padding-bottom: 10px;
+        }
+
+        .person-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .box {
+            background: #f7f9fc;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .label {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .value {
+            font-size: 17px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .transaction {
+            margin-top: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            background: #243b64;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .amount {
+            font-weight: bold;
+            color: #a00000;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 25px;
+            color: #777;
+            font-size: 13px;
+        }
+
+        @media(max-width: 700px) {
+            .person-details {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="logo">DEMO</div>
+        <div>
+            <h1>Income Tax Portal</h1>
+            <p>Taxpayer Information System</p>
+        </div>
+    </div>
+
+
+
+    <div class="container">
+
+        <h2 class="title">Transaction Information</h2>
+
+        <div class="person-details">
+
+            <div class="box">
+                <div class="label">Person Name</div>
+                <div class="value">Rajkumar Kole</div>
+            </div>
+
+            <div class="box">
+                <div class="label">Transaction Date</div>
+                <div class="value">10 August 2026</div>
+            </div>
+
+            <div class="box">
+                <div class="label">Transaction Time</div>
+                <div class="value">9:30 PM</div>
+            </div>
+
+            <div class="box">
+                <div class="label">Bank</div>
+                <div class="value">Kotak Mahindra Bank</div>
+            </div>
+
+            <div class="box">
+                <div class="label">Transaction Location</div>
+                <div class="value">Daman</div>
+            </div>
+
+            <div class="box">
+                <div class="label">Source</div>
+                <div class="value">Daman Games</div>
+            </div>
+
+        </div>
+
+        <div class="transaction">
+
+            <h2 class="title">Transaction Details</h2>
+
+            <table>
+                <tr>
+                    <th>Particular</th>
+                    <th>Details</th>
+                </tr>
+
+                <tr>
+                    <td>Deposited Amount</td>
+                    <td class="amount">₹63,27,000</td>
+                </tr>
+
+                <tr>
+                    <td>Date</td>
+                    <td>10 August 2026</td>
+                </tr>
+
+                <tr>
+                    <td>Time</td>
+                    <td>09:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Bank</td>
+                    <td>Kotak Mahindra Bank</td>
+                </tr>
+
+                <tr>
+                    <td>Reported Source</td>
+                    <td>Daman Games</td>
+                </tr>
+                <tr>
+                    <td>Account Number</td>
+                    <td>40978140****</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        This webpage is created solely for educational/demo purposes.
+        It is not affiliated with or endorsed by the Government of India
+        or the Income Tax Department.
+    </div>
+
+</body>
+
+</html>
